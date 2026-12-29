@@ -1,0 +1,5 @@
+{
+ "skip": {
+  "Cargo.toml": "it cannot be built from a fresh clone: upstream IAS, SOUNDbase, WWB and PDF revisions pin a CSV (comma-separated values) revision that is no longer on GitHub (XTM issue 300); remove this entry when the pins are moved"
+ }
+}
